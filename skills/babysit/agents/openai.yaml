@@ -1,0 +1,4 @@
+interface:
+  display_name: "Babysit"
+  short_description: "Watch a task on a timed continuous turn"
+  default_prompt: "Use $babysit to check CI every 10 minutes until it reaches a terminal state."
