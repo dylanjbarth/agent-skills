@@ -1,0 +1,4 @@
+interface:
+  display_name: "Load balance"
+  short_description: "Compare agent usage headroom and recommend a default"
+  default_prompt: "Use $load-balance to show which coding agent has the most plan headroom right now."

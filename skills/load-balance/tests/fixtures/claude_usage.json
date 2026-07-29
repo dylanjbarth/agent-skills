@@ -1,0 +1,25 @@
+{
+  "five_hour": {
+    "utilization": 18.0,
+    "resets_at": "2026-07-29T00:59:59+00:00"
+  },
+  "seven_day": {
+    "utilization": 42.0,
+    "resets_at": "2026-08-01T20:59:59+00:00"
+  },
+  "limits": [
+    {
+      "kind": "weekly_scoped",
+      "group": "weekly",
+      "percent": 81,
+      "severity": "warning",
+      "resets_at": "2026-08-01T20:59:59+00:00",
+      "scope": {
+        "model": {
+          "display_name": "Fable"
+        }
+      },
+      "is_active": true
+    }
+  ]
+}

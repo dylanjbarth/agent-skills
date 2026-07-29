@@ -25,6 +25,8 @@ npx skills add DylanJBarth/agent-skills --list
 ## Included skills
 
 - `babysit` — Monitor CI, deployments, long-running work, or another agent session in a continuous turn.
+- `load-balance` — Compare Cursor, Codex, and Claude Code plan usage headroom and recommend a default.
+- `agent-delegate` — Spawn or resume work on another coding agent CLI and capture session handles for monitoring.
 
 ## License
 
