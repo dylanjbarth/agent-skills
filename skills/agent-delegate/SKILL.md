@@ -8,8 +8,6 @@ license: MIT
 
 Spawn or resume work on **Cursor**, **Codex**, or **Claude Code** via their CLIs. Capture session handles so the user (or `$babysit`) can monitor progress.
 
-Independent of `$load-balance` — do not auto-run usage probes unless the user asks.
-
 ## Before spawning
 
 Confirm:
@@ -27,12 +25,6 @@ Run from the chosen `cwd`. Substitute `PROMPT` and paths.
 
 ```bash
 cursor agent -p --output-format text "PROMPT"
-```
-
-Background (when supported):
-
-```bash
-cursor agent --bg -p "PROMPT"
 ```
 
 Resume:
