@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent delegate"
+  short_description: "Spawn or resume Cursor, Codex, or Claude via CLI"
+  default_prompt: "Use $agent-delegate to run this prompt on Codex and capture the session id for monitoring."
