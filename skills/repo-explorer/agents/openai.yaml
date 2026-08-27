@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository Explorer"
+  short_description: "Map and explain an unfamiliar codebase"
+  default_prompt: "Use $repo-explorer to explain this repository's architecture and core data flows."
