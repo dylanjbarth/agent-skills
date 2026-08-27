@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pair Work"
+  short_description: "Code through small approved checkpoints"
+  default_prompt: "Use $pair-work to implement this change one approved checkpoint at a time."
